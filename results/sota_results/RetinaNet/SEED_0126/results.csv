@@ -1,0 +1,2 @@
+detector,seed,precision,recall,map50,map50_95,fp,fn,status
+RetinaNet,126,0.827,0.767,0.817,0.32,13.7,19.1,

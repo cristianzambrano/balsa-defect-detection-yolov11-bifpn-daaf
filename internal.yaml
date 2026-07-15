@@ -1,0 +1,6 @@
+path: /content/drive/MyDrive/Balsa/modelo
+test: images/test
+train: images/train
+val: images/val
+names:
+  0: Defect

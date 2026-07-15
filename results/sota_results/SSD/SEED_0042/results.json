@@ -1,0 +1,11 @@
+{
+  "detector": "SSD",
+  "seed": 42,
+  "precision": 0.781,
+  "recall": 0.708,
+  "map50": 0.762,
+  "map50_95": 0.281,
+  "fp": 14.8,
+  "fn": 20.6,
+  "status": ""
+}

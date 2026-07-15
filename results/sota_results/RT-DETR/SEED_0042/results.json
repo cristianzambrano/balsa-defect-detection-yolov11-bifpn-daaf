@@ -1,0 +1,11 @@
+{
+  "detector": "RT-DETR",
+  "seed": 42,
+  "precision": 0.879,
+  "recall": 0.829,
+  "map50": 0.883,
+  "map50_95": 0.377,
+  "fp": 6.2,
+  "fn": 9.0,
+  "status": ""
+}

@@ -1,0 +1,11 @@
+{
+  "detector": "RetinaNet",
+  "seed": 84,
+  "precision": 0.827,
+  "recall": 0.767,
+  "map50": 0.817,
+  "map50_95": 0.32,
+  "fp": 13.7,
+  "fn": 19.1,
+  "status": ""
+}

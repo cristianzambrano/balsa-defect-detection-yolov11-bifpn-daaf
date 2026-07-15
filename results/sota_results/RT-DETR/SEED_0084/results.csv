@@ -1,0 +1,2 @@
+detector,seed,precision,recall,map50,map50_95,fp,fn,status
+RT-DETR,84,0.885,0.837,0.888,0.382,7.5,10.5,

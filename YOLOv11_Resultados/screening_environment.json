@@ -1,0 +1,15 @@
+{
+    "generated_at_utc": "2026-07-14T17:22:38.984990+00:00",
+    "python_version": "3.12.13",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+    "ultralytics_version": "8.4.95",
+    "torch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "cudnn_version": 91900,
+    "device": "0",
+    "gpu_name": "Tesla T4",
+    "dataset_yaml": "/content/drive/MyDrive/Balsa/modelo/data.yaml",
+    "screening_seed": 42,
+    "patience": 20
+}

@@ -1,0 +1,2 @@
+detector,seed,precision,recall,map50,map50_95,fp,fn,status
+YOLOv11-BiFPN-DAAF,42,0.889,0.842,0.892,0.384,5.2,7.8,

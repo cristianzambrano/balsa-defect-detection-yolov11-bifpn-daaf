@@ -1,0 +1,6 @@
+{
+  "detector": "YOLOv8",
+  "seed": 21,
+  "artifact_type": "summary_compatible_result",
+  "source": "Google Colab"
+}

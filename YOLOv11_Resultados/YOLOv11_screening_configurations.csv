@@ -1,0 +1,8 @@
+Configuration,Model_Weights,Img_Size,Maximum_Epochs,Batch,lr0,Optimizer,Momentum,Weight_Decay,Additional_Settings,Patience,Seed
+YOLOv11_Baseline,yolo11n.pt,640,50,8,Auto,auto,Default,Default,Defaults,20,42
+YOLOv11_n512,yolo11n.pt,512,100,8,Auto,auto,Default,Default,Defaults,20,42
+YOLOv11_s640,yolo11s.pt,640,75,8,0.003,SGD,0.937,Default,Momentum = 0.937,20,42
+YOLOv11_s768,yolo11s.pt,768,75,4,0.003,AdamW,Default,0.0002,WD = 0.0002,20,42
+YOLOv11_m512,yolo11m.pt,512,75,8,0.002,SGD,0.937,Default,Momentum = 0.937,20,42
+YOLOv11_m768_AdamW,yolo11m.pt,768,80,4,0.002,AdamW,Default,0.0001,WD = 0.0001,20,42
+YOLOv11_m1024_AdamW,yolo11m.pt,1024,80,2,0.002,AdamW,Default,0.0001,WD = 0.0001,20,42

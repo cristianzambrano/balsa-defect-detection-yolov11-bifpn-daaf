@@ -1,0 +1,6 @@
+{
+  "detector": "YOLOv11-BiFPN-DAAF",
+  "seed": 126,
+  "artifact_type": "summary_compatible_result",
+  "source": "Google Colab"
+}

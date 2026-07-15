@@ -1,0 +1,2 @@
+detector,seed,precision,recall,map50,map50_95,fp,fn,status
+SSD,84,0.793,0.723,0.772,0.29,17.2,23.3,

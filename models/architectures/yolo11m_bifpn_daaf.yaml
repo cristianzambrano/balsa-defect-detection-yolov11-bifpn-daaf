@@ -1,0 +1,52 @@
+# Ultralytics YOLO11 object-detection architecture
+# Balsa wood surface-defect detection: one class (Defect)
+# Scale fixed to YOLO11m through scale: m.
+
+nc: 1
+scale: m
+
+scales:
+  n: [0.50, 0.25, 1024]
+  s: [0.50, 0.50, 1024]
+  m: [0.50, 1.00, 512]
+  l: [1.00, 1.00, 512]
+  x: [1.00, 1.50, 512]
+
+# A3: YOLO11m-BiFPN-DAAF
+# BiFPN is used at the four neck fusion nodes.
+# DAAF refines the three final multi-scale detection features.
+
+backbone:
+  - [-1, 1, Conv, [64, 3, 2]]          # 0-P1/2
+  - [-1, 1, Conv, [128, 3, 2]]         # 1-P2/4
+  - [-1, 2, C3k2, [256, false, 0.25]]  # 2
+  - [-1, 1, Conv, [256, 3, 2]]         # 3-P3/8
+  - [-1, 2, C3k2, [512, false, 0.25]]  # 4
+  - [-1, 1, Conv, [512, 3, 2]]         # 5-P4/16
+  - [-1, 2, C3k2, [512, true]]         # 6
+  - [-1, 1, Conv, [1024, 3, 2]]        # 7-P5/32
+  - [-1, 2, C3k2, [1024, true]]        # 8
+  - [-1, 1, SPPF, [1024, 5]]           # 9
+  - [-1, 2, C2PSA, [1024]]             # 10
+
+head:
+  - [-1, 1, nn.Upsample, [null, 2, nearest]]  # 11
+  - [[-1, 6], 1, BiFPN, [1]]                  # 12
+  - [-1, 2, C3k2, [512, false]]               # 13
+
+  - [-1, 1, nn.Upsample, [null, 2, nearest]]  # 14
+  - [[-1, 4], 1, BiFPN, [1]]                  # 15
+  - [-1, 2, C3k2, [256, false]]               # 16
+  - [-1, 1, DAAF, []]                          # 17-P3/8
+
+  - [-1, 1, Conv, [256, 3, 2]]                # 18
+  - [[-1, 13], 1, BiFPN, [1]]                 # 19
+  - [-1, 2, C3k2, [512, false]]               # 20
+  - [-1, 1, DAAF, []]                          # 21-P4/16
+
+  - [-1, 1, Conv, [512, 3, 2]]                # 22
+  - [[-1, 10], 1, BiFPN, [1]]                 # 23
+  - [-1, 2, C3k2, [1024, true]]               # 24
+  - [-1, 1, DAAF, []]                          # 25-P5/32
+
+  - [[17, 21, 25], 1, Detect, [nc]]            # 26

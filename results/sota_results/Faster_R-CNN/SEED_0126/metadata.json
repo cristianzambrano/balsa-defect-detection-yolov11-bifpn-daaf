@@ -1,0 +1,6 @@
+{
+  "detector": "Faster R-CNN",
+  "seed": 126,
+  "artifact_type": "summary_compatible_result",
+  "source": "Google Colab"
+}

@@ -1,0 +1,11 @@
+{
+  "detector": "YOLOv11-BiFPN-DAAF",
+  "seed": 84,
+  "precision": 0.895,
+  "recall": 0.85,
+  "map50": 0.897,
+  "map50_95": 0.39,
+  "fp": 6.5,
+  "fn": 9.3,
+  "status": ""
+}

@@ -1,0 +1,2 @@
+detector,seed,precision,recall,map50,map50_95,fp,fn,status
+YOLOv11 baseline,21,0.854,0.807,0.863,0.346,6.1,8.7,

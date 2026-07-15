@@ -1,0 +1,2 @@
+detector,seed,precision,recall,map50,map50_95,fp,fn,status
+Faster R-CNN,84,0.847,0.792,0.84,0.345,11.6,16.2,

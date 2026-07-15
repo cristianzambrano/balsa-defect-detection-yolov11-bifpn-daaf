@@ -1,0 +1,2 @@
+detector,seed,precision,recall,map50,map50_95,fp,fn,status
+YOLOv10,42,0.872,0.822,0.878,0.372,6.8,9.6,
