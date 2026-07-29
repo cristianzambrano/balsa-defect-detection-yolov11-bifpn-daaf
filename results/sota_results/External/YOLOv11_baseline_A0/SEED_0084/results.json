@@ -1,0 +1,9 @@
+{
+  "detector": "YOLOv11 baseline (A0)",
+  "seed": 84,
+  "precision": 0.837,
+  "recall": 0.784,
+  "map50": 0.841,
+  "map50_95": 0.326,
+  "status": ""
+}

@@ -1,0 +1,6 @@
+{
+  "detector": "SSD",
+  "seed": 84,
+  "evaluation_type": "external_production_test",
+  "source": "Google Colab"
+}

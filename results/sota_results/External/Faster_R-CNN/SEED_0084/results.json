@@ -1,0 +1,9 @@
+{
+  "detector": "Faster R-CNN",
+  "seed": 84,
+  "precision": 0.822,
+  "recall": 0.759,
+  "map50": 0.816,
+  "map50_95": 0.322,
+  "status": ""
+}

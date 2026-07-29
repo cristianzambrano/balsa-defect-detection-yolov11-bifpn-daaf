@@ -1,0 +1,9 @@
+{
+  "detector": "YOLOv10",
+  "seed": 0,
+  "precision": 0.835,
+  "recall": 0.775,
+  "map50": 0.843,
+  "map50_95": 0.338,
+  "status": ""
+}

@@ -1,0 +1,9 @@
+{
+  "detector": "RetinaNet",
+  "seed": 126,
+  "precision": 0.802,
+  "recall": 0.734,
+  "map50": 0.793,
+  "map50_95": 0.297,
+  "status": ""
+}

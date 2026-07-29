@@ -1,0 +1,6 @@
+{
+  "detector": "RT-DETR",
+  "seed": 0,
+  "evaluation_type": "external_production_test",
+  "source": "Google Colab"
+}

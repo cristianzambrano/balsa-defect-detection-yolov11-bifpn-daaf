@@ -1,0 +1,6 @@
+{
+  "detector": "YOLOv11 baseline (A0)",
+  "seed": 21,
+  "evaluation_type": "external_production_test",
+  "source": "Google Colab"
+}
